@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: rgb(3, 3, 39);
+            border: 1px solid rgb(250, 15, 55);
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 2;
+        }
+
+        .navlink a {
+            text-decoration: none;
+            color: rgba(22, 22, 22, 0.89);
+            padding: 10px;
+            padding-right: 30px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo h1 {
+            color: rgb(71, 147, 182);
+            padding-left: 20px;
+        }
+
+        .hero-section {
+            background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHVvQu6gilvgXtADNsRV7d2jaYCIOWTGjb10ZVj0w5GQ&s=10);
+            height: 600px;
+            background-repeat: no-repeat;
+            width: 100%;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: right;
+            flex-direction: column;
+            opacity: 0.9;
+            margin-top: 20px;
+            gap: -30px;
+
+        }
+
+        .name {
+            margin-left: 30px;
+        }
+
+        .name h1 {
+            color: rgb(245, 139, 10);
+        }
+        .name button{
+            color: rgba(14, 13, 13, 0.932);
+            background-color: palevioletred;
+            border-radius: 20px;
+            height: 50px;
+            width: 120px;
+        }
+        .name h2,p{
+            color: rgba(236, 27, 27, 0.918);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="navbar">
+        <div class="logo">
+
+
+
+            <h1>Piyush Khambayat</h1>
+
+
+
+        </div>
+        <div class="navlink">
+            <a href="navbardemo.html">Home</a>
+            <a href="#">About</a>
+            <a href="#">Skills</a>
+            <a href="#">Projects</a>
+            <a href="#">Education</a>
+            <a href="#">Contact</a>
+
+        </div>
+    </div>
+    <div class="hero-section">
+        <div class="name">
+            <h3>HI, I'M</h2>
+            <h1>PIYUSH KHAMBAYAT</h1>
+            <h2>FRONTENT DEVELOPER</h2>
+            <p>
+                I build beautiful,responsive and user-friendy
+                websites using HTML,CSS and Javascript.
+            </p>
+                <button>Download Cv</button>
+                <button>Hire Me</button>
+        </div>
+    </div>
+    
+    <h2 class="title">ABOUT ME</h2>
+
+    <div class="about">
+        <img src="https://cdn-icons-png.flaticon.com/512/3177/3177440.png" alt="profile">
+
+        <div class="about-content">
+            <h3>Hello! I'm PIYUSH KHAMBAYAT</h3>
+
+            <p>
+                I am a passionate Frontend Developer who loves creating
+                beautiful and functional websites.
+            </p>
+
+            <p><strong>Name:</strong> PIYUSH KHAMBAYAT</p>
+            <p><strong>Email:</strong> piyushkhambayat07@gmail.com</p>
+            <p><strong>Form:</strong> Jalgaon, Maharashtra</p>
+            <p><strong>Freelance:</strong> Available</p>
+        </div>
+    </div>
+
+</body>
+</html>

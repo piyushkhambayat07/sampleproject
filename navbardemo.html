@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=>, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: bisque;
+            border: 1px solid pink;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+
+
+        }
+
+        .navlink a {
+            text-decoration: none;
+            color: black;
+            padding: 10px;
+            padding-right: 10px;
+        }
+        .navlink a:hover{
+        color: red;
+    }
+    .card:hover{
+        box-shadow: 2px 2px 5px 5px rgb(217, 72, 171);
+    }
+    .cards:hover{
+        box-shadow: 2px 2px 5px 5px rgb(217, 72, 171);
+    }
+   
+    
+
+        .btn button {
+            margin-right: 40px;
+            border: none;
+            padding-right: 60px;
+            height: 20px;
+            background-color: chocolate;
+            border-radius: 10px;
+        }
+
+        .nameheading {
+            display: flex;
+            padding-right: 60px;
+
+        }
+
+        #quick {
+            color: orangered;
+        }
+
+        .bite {
+            color: black;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding-left: 30px;
+        }
+
+        .logo i { 
+            font-size: 20px;
+        }
+
+        .hero-section{
+           background-image: url(abc.jpg);
+            height: 400px;
+            background-repeat: no-repeat;
+            width: 100%;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            opacity: 0.9;
+            margin-top: 10px;
+            color: rgb(0, 0, 0);
+        }
+        
+
+        .parent{
+        display: flex;
+        align-items: center;
+           justify-content: center; 
+    }
+    .card{border: 1px solid red;
+        width: 300px;
+        padding: 20px;
+        height: 310px;
+        background-color: beige;
+        margin: 16px;
+
+    }
+
+    .card img{
+        width:100% ;
+        
+    }
+
+    .card h1{
+        padding-left: 50px;
+        color: black
+    }
+    .card button{
+        margin-left: 100px;
+        background-color: orange;
+        border: 0px;
+        
+    }
+    .card p{
+        padding-left: 100px;
+        color: black
+        
+    }
+    </style>
+</head>
+
+<body>
+    <div class="navbar">
+        <div class="logo">
+
+            <i class="fa-solid fa-arrow-pointer"></i>
+
+            <div class="nameheading">
+                <h1 id="quick">Quick</h1>
+                <h1 id="bite">Bite</h1>
+            </div>
+
+        </div>
+        <div class="navlink">
+            <a href="navbardemo.html">Home</a>
+            <a href="#">Resturant</a>
+            <a href="#">Offers</a>
+            <a href="#">Track</a>
+            <a href="#">Contact</a>
+
+
+        </div>
+
+        <div>
+            <label>Search</label>
+           <input type="search">
+        </div>
+        <div class="btn">
+            <button>Order Now</button>
+        </div>
+    </div>
+
+    <div class="hero-section" >
+        <h1>Welcome to my website</h1>
+
+        <h3>Piyush Khambayat 1110</h3>
+    </div>
+     <div class="parent">
+    <div class="card"> 
+        <img src="abc.jpg">
+
+        <h1>Fullstack Java</h1>
+        <p> html css tech</p>
+        <button>apply now</button>
+    </div>
+<div class="card">
+        <img src="abc.jpg">
+
+        <h1>Fullstack python</h1>
+        <p> html css tech</p>
+        <button>apply now</button>
+    </div>
+
+    <div class="card">
+        <img src="abc.jpg">
+        <h1>Fullstack c++</h1>
+        <p> html css tech</p>
+        <button>apply now</button>
+    </div>
+</div>
+
+</body>
+
+</html>

@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ShopSphere</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+/* Navbar */
+header{
+    background:linear-gradient(to right,#0d1b3d,#203a5a);
+    color:white;
+    padding:15px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:bold;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    font-size:15px;
+}
+
+nav a:hover{
+    color:#ddd;
+}
+
+/* Section Title */
+.products{
+    text-align:center;
+    padding:30px;
+}
+
+.products h2{
+    font-size:32px;
+    margin-bottom:30px;
+    color:#333;
+}
+
+/* Product Cards */
+.card-container{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:260px;
+    background:white;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 4px 10px rgba(0,0,0,0.15);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:15px;
+}
+
+.card h3{
+    margin-bottom:8px;
+    color:#222;
+}
+
+.card p{
+    color:#666;
+    margin-bottom:10px;
+}
+
+.price{
+    color:#ff7b00;
+    font-size:22px;
+    font-weight:bold;
+    margin-bottom:15px;
+}
+
+.btn{
+    display:inline-block;
+    background:#0077ff;
+    color:white;
+    text-decoration:none;
+    padding:10px 20px;
+    border-radius:25px;
+}
+
+.btn:hover{
+    background:#b3002d;
+}
+
+/* Footer */
+footer{
+    margin-top:40px;
+    text-align:center;
+    padding:20px;
+    background:#eaeaea;
+    color:#555555b7;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo"> ShopSphere</div>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Shop</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<section class="products">
+    <h2>Popular Products</h2>
+
+    <div class="card-container">
+
+        <div class="card">
+            <img src="https://cdn.thewirecutter.com/wp-content/media/2026/02/BEST-BUDGET-ANDROID-PHONES-2048px-09461.jpg" alt="Smartphone">
+            <div class="card-content">
+                <h3>Smartphone</h3>
+                <p>Powerful performance</p>
+                <div class="price">₹15,000</div>
+                <a href="#" class="btn">Buy Now</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/13-laptop-platinum-right-render-fy25:VP4-1260x795?fmt=png-alpha" alt="Laptop">
+            <div class="card-content">
+                <h3>Laptop</h3>
+                <p>Work & gaming ready</p>
+                <div class="price">₹90,000</div>
+                <a href="#" class="btn">Buy Now</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://plus.unsplash.com/premium_photo-1679513691474-73102089c117?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8aGVhZHBob25lc3xlbnwwfHwwfHx8MA%3D%3D" alt="Headphones">
+            <div class="card-content">
+                <h3>Headphones</h3>
+                <p>Immersive sound</p>
+                <div class="price">₹2,999</div>
+                <a href="#" class="btn">Buy Now</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+</body>
+</html>

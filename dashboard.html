@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio Website</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+}
+
+header{
+    background:#08112b;
+    color:white;
+    padding:15px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:bold;
+    color:#ff4f9a;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-weight:500;
+}
+
+.hero{
+    background:url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200')
+    center/cover;
+    color:white;
+    padding:100px 8%;
+}
+
+.hero h3{
+    font-size:30px;
+}
+
+.hero h1{
+    font-size:55px;
+    color:#ff5ea8;
+    margin:10px 0;
+}
+
+.hero h2{
+    margin-bottom:15px;
+}
+
+.hero p{
+    width:500px;
+    line-height:1.6;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 25px;
+    text-decoration:none;
+    border-radius:5px;
+    margin-right:10px;
+}
+
+.btn1{
+    background:#ff5ea8;
+    color:white;
+}
+
+.btn2{
+    border:2px solid white;
+    color:white;
+}
+
+section{
+    padding:60px 8%;
+}
+
+.title{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:32px;
+}
+
+.about{
+    display:flex;
+    gap:40px;
+    align-items:center;
+}
+
+.about img{
+    width:250px;
+    border-radius:10px;
+}
+
+.about-content p{
+    margin:15px 0;
+    line-height:1.7;
+}
+
+.skills{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:20px;
+}
+
+.skill-box{
+    background:white;
+    padding:20px;
+    text-align:center;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.skill-box i{
+    font-size:45px;
+    margin-bottom:10px;
+}
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+}
+
+.project-card{
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.project-card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+.project-card .content{
+    padding:15px;
+}
+
+.project-card button{
+    background:#ff5ea8;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    margin-top:10px;
+    cursor:pointer;
+}
+
+.education{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.edu-box{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    text-align:center;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.contact form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.contact input,
+.contact textarea{
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+.contact button{
+    background:#ff5ea8;
+    color:white;
+    border:none;
+    padding:12px;
+    cursor:pointer;
+}
+
+footer{
+    background:#08112b;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.social i{
+    margin:10px;
+    font-size:22px;
+    cursor:pointer;
+}
+
+@media(max-width:768px){
+    .hero h1{
+        font-size:40px;
+    }
+
+    .hero p{
+        width:100%;
+    }
+
+    .about{
+        flex-direction:column;
+        text-align:center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">PIYUSH.</div>
+
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Skills</a></li>
+            <li><a href="#">Projects</a></li>
+            <li><a href="#">Education</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="hero">
+    <h3>HI, I'M</h3>
+    <h1>PIYUSH KHAMBAYAT</h1>
+    <h2>FRONTEND DEVELOPER</h2>
+
+    <p>
+        I build beautiful, responsive and user-friendly websites
+        using HTML, CSS and JavaScript.
+    </p>
+
+    <a href="#" class="btn btn1">Download CV</a>
+    <a href="#" class="btn btn2">Hire Me</a>
+</div>
+
+<div>
+    <h2 class="title">ABOUT ME</h2>
+
+    <div class="about">
+        <img src="https://cdn-icons-png.flaticon.com/512/3177/3177440.png" alt="profile">
+
+        <div class="about-content">
+            <h3>Hello! I'm PIYUSH KHAMBAYAT</h3>
+
+            <p>
+                I am a passionate Frontend Developer who loves creating
+                beautiful and functional websites.
+            </p>
+
+            <p><strong>Name:</strong> PIYUSH KHAMBAYAT</p>
+            <p><strong>Email:</strong> piyushkhambayat07@gmail.com</p>
+            <p><strong>Location:</strong> Jalgaon, Maharashtra</p>
+            <p><strong>Freelance:</strong> Available</p>
+        </div>
+    </div>
+</div>
+
+    <h2 class="title">MY SKILLS</h2>
+
+    <div class="skills">
+        <div class="skill-box">
+            <i class="fa-brands fa-html5"></i>
+            <h3>HTML</h3>
+            <p>90%</p>
+        </div>
+
+        <div class="skill-box">
+            <i class="fa-brands fa-css3-alt"></i>
+            <h3>CSS</h3>
+            <p>85%</p>
+        </div>
+
+        <div class="skill-box">
+            <i class="fa-brands fa-js"></i>
+            <h3>JavaScript</h3>
+            <p>75%</p>
+        </div>
+
+        <div class="skill-box">
+            <i class="fa-brands fa-bootstrap"></i>
+            <h3>Bootstrap</h3>
+            <p>80%</p>
+        </div>
+
+        <div class="skill-box">
+            <i class="fa-brands fa-java"></i>
+            <h3>Java</h3>
+            <p>70%</p>
+        </div>
+    </div>
+</div>
+
+<div>
+    <h2 class="title">MY PROJECTS</h2>
+
+    <div class="projects">
+
+        <div class="project-card">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800">
+            <div class="content">
+                <h3>Portfolio Website</h3>
+                <p>Responsive portfolio website using HTML & CSS.</p>
+                <button>View More</button>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800">
+            <div class="content">
+                <h3>E-commerce Website</h3>
+                <p>Responsive online shopping website.</p>
+                <button>View More</button>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800">
+            <div class="content">
+                <h3>Dashboard Design</h3>
+                <p>Modern dashboard UI design project.</p>
+                <button>View More</button>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<div>
+    <h2 class="title">EDUCATION</h2>
+
+    <div class="education">
+
+        <div class="edu-box">
+            <h3>Diploma</h3>
+            <p>Computer Engineering</p>
+            <p>SSPIT Chopda</p>
+            <p>2024 - 2027</p>
+        </div>
+
+
+    </div>
+</div>
+
+<div class="contact">
+    <h2 class="title">CONTACT ME</h2>
+
+    <form>
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Your Email">
+        <textarea rows="5" placeholder="Your Message"></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</div>
+
+<footer>
+    <div class="social">
+        <i class="fab fa-facebook"></i>
+        <i class="fab fa-instagram"></i>
+        <i class="fab fa-linkedin"></i>
+        <i class="fab fa-github"></i>
+    </div>
+
+    <p>© 2026 Piyush Khambayat. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
